@@ -424,7 +424,7 @@
 				"when": "planet",
 				"model": {
 					"type": "minecraft:model",
-					"model": "minecraft:item/cube_planet",
+					"model": "minecraft:item/planet",
 					"tints": [
 						{
 							"type": "minecraft:dye",
