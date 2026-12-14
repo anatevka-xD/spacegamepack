@@ -5,19 +5,6 @@
 		"index": 0,
 		"cases": [
 			{
-				"when": "base",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/base",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
 				"when": "simplex_1_1",
 				"model": {
 					"type": "minecraft:model",
@@ -437,7 +424,7 @@
 				"when": "planet",
 				"model": {
 					"type": "minecraft:model",
-					"model": "minecraft:item/planet",
+					"model": "minecraft:item/cube_planet",
 					"tints": [
 						{
 							"type": "minecraft:dye",
@@ -542,6 +529,123 @@
 				"model": {
 					"type": "minecraft:model",
 					"model": "minecraft:item/thruster",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "craters_1_1",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:item/craters_1_1",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "craters_1_2",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:item/craters_1_2",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "craters_1_3",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:item/craters_1_3",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "craters_2_1",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:item/craters_2_1",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "craters_2_2",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:item/craters_2_2",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "craters_2_3",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:item/craters_2_3",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "craters_3_1",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:item/craters_3_1",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "craters_3_2",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:item/craters_3_2",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "craters_3_3",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:item/craters_3_3",
 					"tints": [
 						{
 							"type": "minecraft:dye",
