@@ -653,6 +653,19 @@
 						}
 					]
 				}
+			},
+			{
+				"when": "base",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:item/base",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
 			}
 		],
 		"fallback": {
