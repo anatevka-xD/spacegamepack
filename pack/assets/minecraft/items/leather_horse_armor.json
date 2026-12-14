@@ -5,6 +5,19 @@
 		"index": 0,
 		"cases": [
 			{
+				"when": "base",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:item/base",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
 				"when": "simplex_1_1",
 				"model": {
 					"type": "minecraft:model",
