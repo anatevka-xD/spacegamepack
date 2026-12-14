@@ -5,6 +5,19 @@
 		"index": 0,
 		"cases": [
 			{
+				"when": "planet",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:item/cube_planet",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
 				"when": "exhaust",
 				"model": {
 					"type": "minecraft:model",
