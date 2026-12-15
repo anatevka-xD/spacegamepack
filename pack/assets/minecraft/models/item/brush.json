@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "minecraft:item/brush_head",
-    "layer1": "minecraft:item/brush_handle"
-  }
-}
