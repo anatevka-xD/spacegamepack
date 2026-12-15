@@ -5,10 +5,10 @@
 		"index": 0,
 		"cases": [
 			{
-				"when": "simplex_1_1",
+				"when": "armor_plating",
 				"model": {
 					"type": "minecraft:model",
-					"model": "minecraft:item/simplex_1_1",
+					"model": "minecraft:item/armor_plating",
 					"tints": [
 						{
 							"type": "minecraft:dye",
@@ -18,426 +18,10 @@
 				}
 			},
 			{
-				"when": "simplex_1_2",
+				"when": "base",
 				"model": {
 					"type": "minecraft:model",
-					"model": "minecraft:item/simplex_1_2",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "simplex_1_3",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/simplex_1_3",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "simplex_1_4",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/simplex_1_4",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "simplex_2_1",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/simplex_2_1",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "simplex_2_2",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/simplex_2_2",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "simplex_2_3",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/simplex_2_3",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "simplex_2_4",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/simplex_2_4",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "simplex_3_1",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/simplex_3_1",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "simplex_3_2",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/simplex_3_2",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "simplex_3_3",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/simplex_3_3",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "simplex_3_4",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/simplex_3_4",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "simplex_4_1",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/simplex_4_1",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "simplex_4_2",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/simplex_4_2",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "simplex_4_3",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/simplex_4_3",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "simplex_4_4",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/simplex_4_4",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "cellular_1_1",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/cellular_1_1",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "cellular_1_2",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/cellular_1_2",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "cellular_1_3",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/cellular_1_3",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "cellular_1_4",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/cellular_1_4",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "cellular_2_1",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/cellular_2_1",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "cellular_2_2",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/cellular_2_2",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "cellular_2_3",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/cellular_2_3",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "cellular_2_4",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/cellular_2_4",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "cellular_3_1",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/cellular_3_1",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "cellular_3_2",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/cellular_3_2",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "cellular_3_3",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/cellular_3_3",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "cellular_3_4",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/cellular_3_4",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "cellular_4_1",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/cellular_4_1",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "cellular_4_2",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/cellular_4_2",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "cellular_4_3",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/cellular_4_3",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "cellular_4_4",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/cellular_4_4",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "planet",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/planet",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "exhaust",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/exhaust",
+					"model": "minecraft:planet/base",
 					"tints": [
 						{
 							"type": "minecraft:dye",
@@ -460,6 +44,214 @@
 				}
 			},
 			{
+				"when": "cellular_1_1",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/cellular_1_1",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "cellular_1_2",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/cellular_1_2",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "cellular_1_3",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/cellular_1_3",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "cellular_1_4",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/cellular_1_4",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "cellular_2_1",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/cellular_2_1",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "cellular_2_2",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/cellular_2_2",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "cellular_2_3",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/cellular_2_3",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "cellular_2_4",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/cellular_2_4",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "cellular_3_1",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/cellular_3_1",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "cellular_3_2",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/cellular_3_2",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "cellular_3_3",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/cellular_3_3",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "cellular_3_4",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/cellular_3_4",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "cellular_4_1",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/cellular_4_1",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "cellular_4_2",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/cellular_4_2",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "cellular_4_3",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/cellular_4_3",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "cellular_4_4",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/cellular_4_4",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
 				"when": "core",
 				"model": {
 					"type": "minecraft:model",
@@ -473,10 +265,10 @@
 				}
 			},
 			{
-				"when": "gyroscope",
+				"when": "craters_1_1",
 				"model": {
 					"type": "minecraft:model",
-					"model": "minecraft:item/gyroscope",
+					"model": "minecraft:planet/craters_1_1",
 					"tints": [
 						{
 							"type": "minecraft:dye",
@@ -486,10 +278,10 @@
 				}
 			},
 			{
-				"when": "fuel_tank",
+				"when": "craters_1_2",
 				"model": {
 					"type": "minecraft:model",
-					"model": "minecraft:item/fuel_tank",
+					"model": "minecraft:planet/craters_1_2",
 					"tints": [
 						{
 							"type": "minecraft:dye",
@@ -499,10 +291,88 @@
 				}
 			},
 			{
-				"when": "armor_plating",
+				"when": "craters_1_3",
 				"model": {
 					"type": "minecraft:model",
-					"model": "minecraft:item/armor_plating",
+					"model": "minecraft:planet/craters_1_3",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "craters_2_1",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/craters_2_1",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "craters_2_2",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/craters_2_2",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "craters_2_3",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/craters_2_3",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "craters_3_1",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/craters_3_1",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "craters_3_2",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/craters_3_2",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "craters_3_3",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/craters_3_3",
 					"tints": [
 						{
 							"type": "minecraft:dye",
@@ -525,140 +395,270 @@
 				}
 			},
 			{
+				"when": "exhaust",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:item/exhaust",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "fuel_tank",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:item/fuel_tank",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "gyroscope",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:item/gyroscope",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "planet",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:item/planet",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "simplex_1_1",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/simplex_1_1",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "simplex_1_2",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/simplex_1_2",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "simplex_1_3",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/simplex_1_3",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "simplex_1_4",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/simplex_1_4",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "simplex_2_1",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/simplex_2_1",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "simplex_2_2",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/simplex_2_2",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "simplex_2_3",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/simplex_2_3",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "simplex_2_4",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/simplex_2_4",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "simplex_3_1",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/simplex_3_1",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "simplex_3_2",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/simplex_3_2",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "simplex_3_3",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/simplex_3_3",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "simplex_3_4",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/simplex_3_4",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "simplex_4_1",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/simplex_4_1",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "simplex_4_2",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/simplex_4_2",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "simplex_4_3",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/simplex_4_3",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
+				"when": "simplex_4_4",
+				"model": {
+					"type": "minecraft:model",
+					"model": "minecraft:planet/simplex_4_4",
+					"tints": [
+						{
+							"type": "minecraft:dye",
+							"default": -1
+						}
+					]
+				}
+			},
+			{
 				"when": "thruster",
 				"model": {
 					"type": "minecraft:model",
 					"model": "minecraft:item/thruster",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "craters_1_1",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/craters_1_1",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "craters_1_2",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/craters_1_2",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "craters_1_3",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/craters_1_3",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "craters_2_1",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/craters_2_1",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "craters_2_2",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/craters_2_2",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "craters_2_3",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/craters_2_3",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "craters_3_1",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/craters_3_1",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "craters_3_2",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/craters_3_2",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "craters_3_3",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/craters_3_3",
-					"tints": [
-						{
-							"type": "minecraft:dye",
-							"default": -1
-						}
-					]
-				}
-			},
-			{
-				"when": "base",
-				"model": {
-					"type": "minecraft:model",
-					"model": "minecraft:item/base",
 					"tints": [
 						{
 							"type": "minecraft:dye",

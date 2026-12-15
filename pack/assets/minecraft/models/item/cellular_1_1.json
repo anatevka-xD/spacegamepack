@@ -1,7 +1,0 @@
-{
-	"parent": "minecraft:item/planet",
-	"textures": {
-		"0": "minecraft:item/cellular_1_1",
-		"particle": "minecraft:item/cellular_1_1"
-	}
-}
